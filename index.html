@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VERDANT — Issue 04 | New Year, Greener You — By Adjanny Atzin Chávez Lerma</title>
+  <title>New Year, Greener You — VERDANT Issue 04 | Adjanny Atzin Chávez Lerma</title>
 
-  <!-- Distinctive Editorial Typography: Bricolage Grotesque, Newsreader, IBM Plex Mono -->
+  <!-- Google Fonts: Bricolage Grotesque, Newsreader, and IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
@@ -21,13 +21,13 @@
             paperWarm: '#EFECE4',
             paperCard: '#FAF8F3',
             forest: '#16261E',
-            forestSoft: '#2B4236',
-            terracotta: '#B85435',
+            forestSoft: '#3A4E43',
+            terracotta: '#A84A2E',
             sage: '#DCE5DD',
-            hairline: '#D6D0C4',
+            hairline: '#D4CEC1',
           },
           fontFamily: {
-            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            display: ['"Bricolage Grotesque"', 'sans-serif'],
             serif: ['"Newsreader"', 'Georgia', 'serif'],
             mono: ['"IBM Plex Mono"', 'monospace'],
           },
@@ -37,81 +37,73 @@
   </script>
 
   <style>
-    /* Authentic Print Magazine Paper & Ink Styling */
+    /* Editorial paper texture and base typography */
     body {
-      background-color: #DFD9CE;
-      background-image: radial-gradient(rgba(22, 38, 30, 0.055) 1px, transparent 0);
-      background-size: 20px 20px;
+      background-color: #E2DDD2;
+      background-image: radial-gradient(rgba(22, 38, 30, 0.05) 1px, transparent 0);
+      background-size: 22px 22px;
       color: #16261E;
       font-family: 'Newsreader', Georgia, serif;
       -webkit-font-smoothing: antialiased;
     }
 
-    .magazine-sheet {
+    .magazine-page {
       background-color: #F7F4EE;
-      background-image:
-        radial-gradient(rgba(22, 38, 30, 0.025) 1px, transparent 0),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.4), rgba(239, 236, 228, 0.4));
-      background-size: 18px 18px, 100% 100%;
-      box-shadow:
-        0 28px 65px -15px rgba(22, 38, 30, 0.2),
-        0 4px 14px rgba(22, 38, 30, 0.06);
-      border: 1px solid #CFC8BA;
+      border: 1px solid #C9C2B3;
+      box-shadow: 0 24px 60px -18px rgba(22, 38, 30, 0.18);
     }
 
-    /* Editorial Drop Cap */
-    .editorial-dropcap::first-letter {
+    /* Editorial drop cap for opening paragraph */
+    .lead-dropcap::first-letter {
       float: left;
       font-family: 'Bricolage Grotesque', sans-serif;
-      font-size: 3.65rem;
-      line-height: 0.8;
-      padding-top: 0.22rem;
+      font-size: 3.45rem;
+      line-height: 0.82;
+      padding-top: 0.2rem;
       padding-right: 0.65rem;
-      padding-bottom: 0.05rem;
       font-weight: 700;
       color: #16261E;
     }
 
-    /* Subtle Photo Zoom on Hover */
-    .editorial-frame img {
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    /* Subtle hover zoom on editorial photography */
+    .photo-box img {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .editorial-frame:hover img {
+    .photo-box:hover img {
       transform: scale(1.025);
     }
 
-    /* Clean Typographic Grammar Highlighting (Underlines Only, No Heavy Bars) */
-    .g-mark {
-      transition: background-color 0.2s ease, border-color 0.2s ease;
+    /* Optional grammar highlight mode (clean underlines only, no heavy bars) */
+    .g-item {
       position: relative;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
     }
 
-    body.grammar-on .g-future {
-      border-bottom: 1.5px solid #2B6C4C;
-      background-color: rgba(43, 108, 76, 0.07);
+    body.grammar-active .g-future {
+      border-bottom: 1.5px solid #286647;
+      background-color: rgba(40, 102, 71, 0.08);
     }
 
-    body.grammar-on .g-passive {
-      border-bottom: 1.5px solid #B85435;
-      background-color: rgba(184, 84, 53, 0.07);
+    body.grammar-active .g-passive {
+      border-bottom: 1.5px solid #A84A2E;
+      background-color: rgba(168, 74, 46, 0.08);
     }
 
-    body.grammar-on .g-compare {
-      border-bottom: 1.5px solid #9A6B26;
-      background-color: rgba(154, 107, 38, 0.08);
+    body.grammar-active .g-compare {
+      border-bottom: 1.5px solid #8E621E;
+      background-color: rgba(142, 98, 30, 0.09);
     }
 
-    body.grammar-on .g-vocab {
-      border-bottom: 1.5px solid #5C3D5E;
-      background-color: rgba(92, 61, 94, 0.07);
+    body.grammar-active .g-vocab {
+      border-bottom: 1.5px solid #593B5B;
+      background-color: rgba(89, 59, 91, 0.08);
     }
 
-    /* Tooltip on Hover when Grammar Spotlight is Active */
-    body.grammar-on .g-mark:hover::after {
-      content: attr(data-rule);
+    body.grammar-active .g-item:hover::after {
+      content: attr(data-note);
       position: absolute;
-      bottom: 125%;
+      bottom: 130%;
       left: 50%;
       transform: translateX(-50%);
       background-color: #16261E;
@@ -123,658 +115,518 @@
       border-radius: 3px;
       white-space: nowrap;
       z-index: 50;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
       pointer-events: none;
     }
 
-    /* Completed Goal Card State */
-    .goal-card.is-checked {
-      background-color: #EEF2EB;
-      border-color: #2B4236;
+    /* Checked monthly goal styling */
+    .month-entry.is-done {
+      background-color: #EEF2EC;
+      border-color: #3A4E43;
     }
 
-    .goal-card.is-checked .goal-title-text {
-      color: #2B4236;
-    }
-
-    /* Print / Export PDF Rules */
+    /* Clean print / PDF export layout */
     @media print {
       body {
         background: #F7F4EE !important;
-        padding: 0 !important;
       }
       .no-print {
         display: none !important;
       }
-      .spread-container {
+      .magazine-spread {
         display: block !important;
         max-width: 100% !important;
         padding: 0 !important;
       }
-      .magazine-sheet {
+      .magazine-page {
         box-shadow: none !important;
         border: none !important;
-        margin-bottom: 0 !important;
         page-break-after: always;
         break-after: page;
       }
-      .magazine-sheet:last-child {
+      .magazine-page:last-child {
         page-break-after: auto;
         break-after: auto;
       }
     }
   </style>
 </head>
-<body class="min-h-screen pb-16 selection:bg-terracotta/15 selection:text-forest">
+<body class="min-h-screen pb-14 selection:bg-terracotta/15 selection:text-forest">
 
-  <!-- ===================================================================== -->
-  <!-- EDITORIAL TOOLBAR                                                     -->
-  <!-- ===================================================================== -->
-  <nav class="no-print sticky top-3 z-40 max-w-6xl mx-auto px-3 sm:px-6 mb-5">
-    <div class="bg-paperCard/95 backdrop-blur-md text-forest px-4 py-2.5 rounded-xl shadow-md border border-hairline flex flex-wrap items-center justify-between gap-3">
-
-      <!-- Masthead Mini Title & Author Credit -->
-      <div class="flex items-center gap-2.5">
-        <span class="font-display italic font-bold text-lg tracking-tight text-forest">VERDANT</span>
-        <span class="hidden sm:inline-block h-3.5 w-px bg-hairline"></span>
-        <span class="font-mono text-[10.5px] sm:text-[11px] uppercase tracking-wider text-forestSoft">
-          Issue 04 • By <strong class="text-forest font-semibold">Adjanny Atzin Chávez Lerma</strong>
-        </span>
+  <!-- Minimal Top Editorial Toolbar -->
+  <header class="no-print sticky top-3 z-40 max-w-6xl mx-auto px-3 sm:px-6 mb-5">
+    <div class="bg-paperCard/95 backdrop-blur-md border border-hairline rounded-lg px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px] text-forestSoft">
+        <span class="font-display italic font-bold text-base text-forest tracking-tight">VERDANT</span>
+        <span class="text-hairline">|</span>
+        <span>ISSUE 04</span>
+        <span class="text-hairline">|</span>
+        <span>By <strong class="font-medium text-forest">Adjanny Atzin Chávez Lerma</strong></span>
       </div>
 
-      <!-- View Mode Switcher (Spread / Page 01 / Page 02) -->
-      <div class="flex items-center bg-paperWarm p-0.5 rounded-lg border border-hairline font-mono text-[11px]">
-        <button type="button" id="btn-view-spread" onclick="setViewMode('spread')" class="px-2.5 py-1 rounded-md bg-forest text-paper font-medium transition cursor-pointer">
-          2-Page Spread
-        </button>
-        <button type="button" id="btn-view-p1" onclick="setViewMode('p1')" class="px-2.5 py-1 rounded-md text-forestSoft hover:text-forest transition cursor-pointer">
-          Page 01
-        </button>
-        <button type="button" id="btn-view-p2" onclick="setViewMode('p2')" class="px-2.5 py-1 rounded-md text-forestSoft hover:text-forest transition cursor-pointer">
-          Page 02
-        </button>
-      </div>
+      <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
+        <!-- Layout Mode Toggle: 2-Page Spread vs 1-Page View -->
+        <div class="inline-flex rounded border border-hairline bg-paperWarm p-0.5">
+          <button type="button" id="btn-spread" onclick="switchLayout('spread')" class="px-2.5 py-1 rounded bg-forest text-paper transition cursor-pointer">
+            2-Page
+          </button>
+          <button type="button" id="btn-single" onclick="switchLayout('single')" class="px-2.5 py-1 rounded text-forestSoft hover:text-forest transition cursor-pointer">
+            1-Page
+          </button>
+        </div>
 
-      <!-- Grammar Spotlight & Export PDF Controls -->
-      <div class="flex items-center gap-2">
-        <button type="button" id="btn-grammar" onclick="toggleGrammarSpotlight()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-mono text-[11px] border border-hairline bg-paper hover:border-forest text-forest transition cursor-pointer">
-          <span id="grammar-dot" class="w-2 h-2 rounded-full bg-forestSoft/40"></span>
-          <span id="grammar-label">Grammar Spotlight: Off</span>
+        <!-- Optional Grammar Highlight Toggle -->
+        <button type="button" id="btn-grammar" onclick="toggleGrammar()" class="px-2.5 py-1.5 rounded border border-hairline bg-paper hover:border-forest text-forest transition cursor-pointer">
+          Grammar: Off
         </button>
 
-        <button type="button" onclick="window.print()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-mono text-[11px] bg-forest hover:bg-forestSoft text-paper font-medium transition cursor-pointer">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V4h12v5M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v6H6v-6z" />
-          </svg>
-          <span>Save / PDF</span>
+        <!-- Print / Save PDF Button -->
+        <button type="button" onclick="window.print()" class="px-3 py-1.5 rounded bg-forest hover:bg-forestSoft text-paper transition cursor-pointer">
+          Print / PDF
         </button>
       </div>
     </div>
 
-    <!-- Collapsible Grammar Underline Key -->
-    <div id="grammar-legend" class="hidden mt-2 bg-paperCard/95 backdrop-blur-md text-forest px-4 py-2 rounded-lg border border-hairline shadow-sm font-mono text-[11px] flex flex-wrap items-center justify-center gap-x-5 gap-y-1.5">
-      <span class="uppercase tracking-wider text-forestSoft">Underline Key:</span>
+    <!-- Subtle Inline Legend Shown Only When Grammar Highlight Is Active -->
+    <div id="grammar-key" class="hidden mt-2 bg-paperCard/95 border border-hairline rounded-lg px-4 py-2 font-mono text-[10.5px] text-forestSoft flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+      <span class="uppercase tracking-wider text-forest">Key:</span>
       <span class="inline-flex items-center gap-1.5">
-        <span class="w-4 border-b-2 border-[#2B6C4C]"></span>
-        <span>Future (Pres. Cont., going to, will/won't)</span>
+        <span class="w-3.5 border-b-2 border-[#286647]"></span>
+        <span>Future (pres. cont., going to, will/won't)</span>
       </span>
       <span class="inline-flex items-center gap-1.5">
-        <span class="w-4 border-b-2 border-[#B85435]"></span>
-        <span>Passive Voice (Past, Present &amp; Impersonal)</span>
+        <span class="w-3.5 border-b-2 border-[#A84A2E]"></span>
+        <span>Passive Voice (past, present, impersonal)</span>
       </span>
       <span class="inline-flex items-center gap-1.5">
-        <span class="w-4 border-b-2 border-[#9A6B26]"></span>
+        <span class="w-3.5 border-b-2 border-[#8E621E]"></span>
         <span>Comparisons &amp; Exclamation</span>
       </span>
       <span class="inline-flex items-center gap-1.5">
-        <span class="w-4 border-b-2 border-[#5C3D5E]"></span>
+        <span class="w-3.5 border-b-2 border-[#593B5B]"></span>
         <span>Vocabulary &amp; -ed/-ing Adjectives</span>
       </span>
     </div>
-  </nav>
+  </header>
 
-  <!-- ===================================================================== -->
-  <!-- TWO-PAGE EDITORIAL MAGAZINE SPREAD                                    -->
-  <!-- ===================================================================== -->
-  <main id="spread-wrapper" class="spread-container max-w-[1420px] mx-auto px-3 sm:px-6 grid grid-cols-1 xl:grid-cols-2 gap-6 items-start">
+  <!-- Two-Page Magazine Container -->
+  <main id="magazine-spread" class="magazine-spread max-w-[1420px] mx-auto px-3 sm:px-6 grid grid-cols-1 xl:grid-cols-2 gap-6 items-start">
 
     <!-- =================================================================== -->
-    <!-- PAGE 01: COVER STORY, PHOTO ESSAY & CORE 4-SECTION FEATURE          -->
+    <!-- PAGE 1: MAIN FEATURE ARTICLE                                        -->
     <!-- =================================================================== -->
-    <article id="page-01" class="magazine-sheet rounded-md overflow-hidden flex flex-col justify-between">
+    <article id="page-one" class="magazine-page rounded-md overflow-hidden flex flex-col justify-between">
       <div>
-        <!-- Top Masthead Header -->
-        <header class="px-6 sm:px-10 pt-7 pb-4 border-b border-hairline">
-          <div class="flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-forestSoft mb-2.5">
-            <span>ISSUE 04 • WINTER / NEW YEAR</span>
-            <span>ENGLISH LEVEL 4 FINAL PROJECT</span>
-            <span>VOL. IV</span>
+        <!-- Cover Masthead & Credits -->
+        <div class="px-6 sm:px-10 pt-7 pb-4 border-b border-hairline">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-forestSoft mb-2">
+            <span>VERDANT • ISSUE 04</span>
+            <span>ENGLISH LEVEL 4 PROJECT</span>
           </div>
 
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-t-2 border-b border-forest py-3">
-            <h1 class="font-display text-5xl sm:text-6xl font-extrabold tracking-tight leading-none text-forest">
-              VERDANT
-            </h1>
-            <p class="font-serif italic text-base sm:text-lg text-forestSoft max-w-xs sm:text-right leading-snug">
-              Living lighter, wasting less, and keeping January promises.
-            </p>
-          </div>
-
-          <!-- Author Credit Line -->
-          <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] text-forestSoft">
-            <span>WRITTEN &amp; DESIGNED BY <strong class="text-forest font-semibold">ADJANNY ATZIN CHÁVEZ LERMA</strong></span>
-            <span>SUSTAINABLE LIVING</span>
-          </div>
-        </header>
-
-        <!-- Page 01 Main Body -->
-        <div class="p-6 sm:p-10 space-y-6">
-
-          <!-- Feature Headline & Deck -->
-          <div class="space-y-2">
-            <span class="font-mono text-[11px] uppercase tracking-widest text-terracotta font-medium block">
-              01 — Cover Feature
-            </span>
-            <h2 class="font-display text-3xl sm:text-[40px] font-bold leading-[1.06] text-forest">
+          <div class="border-t-2 border-b border-forest py-3 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <h1 class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight text-forest leading-none">
               New Year, <span class="font-serif italic font-normal text-forestSoft">Greener You</span>
-            </h2>
-            <p class="font-serif italic text-lg text-forestSoft leading-snug">
-              The January reset: turning everyday habits into realistic environmental resolutions at home, at school, and across our local community.
-            </p>
+            </h1>
+            <span class="font-mono text-[10.5px] uppercase tracking-wider text-terracotta">
+              By Adjanny Atzin Chávez Lerma
+            </span>
           </div>
 
-          <!-- 1. COVER HERO PHOTOGRAPH WITH CUSTOM BOTANICAL SVG FALLBACK -->
-          <figure class="space-y-2">
-            <div class="editorial-frame relative aspect-[16/9] w-full overflow-hidden rounded border border-hairline bg-sage">
+          <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] text-forestSoft">
+            <span>Authored &amp; Designed by <strong class="font-medium text-forest">Adjanny Atzin Chávez Lerma</strong></span>
+            <span>HOME • SCHOOL • COMMUNITY</span>
+          </div>
+        </div>
+
+        <!-- Page 1 Content -->
+        <div class="p-6 sm:p-10 space-y-6">
+          <p class="font-serif italic text-lg text-forestSoft leading-snug border-b border-hairline pb-4">
+            Practical eco-resolutions connecting past habits, today's recycling routines, public beliefs, and real plans for the months ahead.
+          </p>
+
+          <!-- Main Hero Photo with Subtle SVG Fallback -->
+          <figure class="space-y-1.5">
+            <div class="photo-box aspect-[16/9] w-full overflow-hidden rounded border border-hairline bg-sage">
               <img
-                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1300&q=85"
-                alt="Hands nurturing a vibrant green seedling in warm sunlight"
+                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+                alt="Hands holding a green plant sprout in natural light"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-                class="w-full h-full object-cover object-center"
+                class="w-full h-full object-cover"
               />
-              <!-- Bespoke Botanical SVG Illustration Fallback -->
               <svg class="hidden w-full h-full" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="botanicalBg" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#DCE5DD"/>
-                    <stop offset="55%" stop-color="#C3D4C6"/>
-                    <stop offset="100%" stop-color="#9BB5A1"/>
-                  </linearGradient>
-                  <radialGradient id="sunGlow" cx="0.78" cy="0.22" r="0.45">
-                    <stop offset="0%" stop-color="#F7F4EE" stop-opacity="0.85"/>
-                    <stop offset="100%" stop-color="#DCE5DD" stop-opacity="0"/>
-                  </radialGradient>
-                </defs>
-                <rect width="800" height="450" fill="url(#botanicalBg)"/>
-                <rect width="800" height="450" fill="url(#sunGlow)"/>
-                <path d="M0 370 Q220 330 420 375 T800 355 L800 450 L0 450 Z" fill="#2B4236" opacity="0.22"/>
-                <path d="M0 395 Q280 365 540 400 T800 385 L800 450 L0 450 Z" fill="#16261E" opacity="0.32"/>
-                <path d="M400 395 C400 310 395 230 405 145" stroke="#16261E" stroke-width="5" stroke-linecap="round" fill="none"/>
-                <path d="M402 260 C340 245 295 190 315 140 C365 150 400 205 402 260 Z" fill="#2B4236"/>
-                <path d="M403 220 C465 195 515 145 495 95 C445 108 408 165 403 220 Z" fill="#16261E"/>
-                <path d="M401 315 C350 305 318 268 332 230 C368 238 396 278 401 315 Z" fill="#B85435" opacity="0.82"/>
-                <circle cx="620" cy="100" r="42" fill="#F7F4EE" opacity="0.55"/>
+                <rect width="800" height="450" fill="#DCE5DD"/>
+                <circle cx="640" cy="95" r="45" fill="#F7F4EE" opacity="0.7"/>
+                <path d="M0 375 Q240 335 460 378 T800 360 L800 450 L0 450 Z" fill="#3A4E43" opacity="0.25"/>
+                <path d="M400 390 C400 305 398 225 404 150" stroke="#16261E" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+                <path d="M402 255 C345 240 305 190 322 142 C368 152 398 202 402 255 Z" fill="#3A4E43"/>
+                <path d="M403 215 C460 192 505 148 488 100 C442 112 408 162 403 215 Z" fill="#16261E"/>
               </svg>
             </div>
-            <figcaption class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-forestSoft border-b border-hairline pb-2">
-              <span>Fig. 01 — New growth begins with small daily habits at home and on campus.</span>
-              <span>By Adjanny Atzin Chávez Lerma</span>
+            <figcaption class="font-mono text-[10px] text-forestSoft flex flex-wrap justify-between gap-2">
+              <span>Fig. 01 — Everyday eco-habits start with simple choices.</span>
+              <span>Credit: Adjanny Atzin Chávez Lerma</span>
             </figcaption>
           </figure>
 
-          <!-- CORE 4-SECTION EDITORIAL ARTICLE -->
-          <div id="core-essay-columns" class="grid grid-cols-1 md:grid-cols-2 gap-6 text-[15.5px] leading-[1.72] text-forest/95">
-
-            <!-- Left Column: Section 1 & Section 2 -->
+          <!-- Four Required Sections in Two Editorial Columns -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-[15.5px] leading-[1.7] text-forest">
             <div class="space-y-5">
-              <!-- SECTION 1 -->
+              <!-- Section 1: Catchy Headline & Hook Introduction -->
               <section class="space-y-1.5">
-                <h3 class="font-mono text-[11px] uppercase tracking-widest text-terracotta font-medium border-b border-hairline pb-1">
-                  01 / The January Reset
-                </h3>
-                <p class="editorial-dropcap">
-                  Starting a new year brings mixed feelings. Many people feel <span class="g-mark g-vocab" data-rule="-ed Adjective (Emotion)">excited</span> about a fresh start, while others feel <span class="g-mark g-vocab" data-rule="-ed Adjective (Emotion)">overwhelmed</span> or <span class="g-mark g-vocab" data-rule="-ed Adjective (Emotion)">worried</span> when resolution lists look <span class="g-mark g-vocab" data-rule="-ing Adjective (Thing)">confusing</span> or impossible to keep. Eco-friendly goals do not have to be <span class="g-mark g-compare" data-rule="Comparison: as...as">as stressful as</span> changing your whole life overnight; small steps are often <span class="g-mark g-compare" data-rule="Comparison: more/less...than">more practical than</span> big promises. <span class="g-mark g-compare" data-rule="Exclamation + Comparison: like">What a fresh chance to rethink how we live like mindful neighbors!</span>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-terracotta border-b border-hairline pb-1">
+                  01 — Catchy Headline &amp; Hook Introduction
+                </h2>
+                <p class="lead-dropcap">
+                  New Year goals can make people feel <span class="g-item g-vocab" data-note="-ed adjective: excited">excited</span> to start fresh, yet many also feel <span class="g-item g-vocab" data-note="-ed adjective: overwhelmed">overwhelmed</span> or <span class="g-item g-vocab" data-note="-ed adjective: worried">worried</span> when lists sound <span class="g-item g-vocab" data-note="-ing adjective: confusing">confusing</span>. Going green does not need to be <span class="g-item g-compare" data-note="Comparison: as...as">as stressful as</span> changing everything at once; steady habits are often <span class="g-item g-compare" data-note="Comparison: more/less than">more realistic than</span> dramatic vows. <span class="g-item g-compare" data-note="Exclamation + like">What a great moment to live more thoughtfully like caring neighbors!</span>
                 </p>
               </section>
 
-              <!-- SECTION 2 -->
-              <section class="space-y-1.5 pt-3 border-t border-hairline">
-                <h3 class="font-mono text-[11px] uppercase tracking-widest text-terracotta font-medium border-b border-hairline pb-1">
-                  02 / Past Waste &amp; Current Actions
-                </h3>
+              <!-- Section 2: Past Waste & Current Actions -->
+              <section class="space-y-1.5 pt-4 border-t border-hairline">
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-terracotta border-b border-hairline pb-1">
+                  02 — Past Waste &amp; Current Actions
+                </h2>
                 <p>
-                  In past years, plenty of electricity <span class="g-mark g-passive" data-rule="Simple Past Passive">was wasted</span> because chargers and devices <span class="g-mark g-passive" data-rule="Simple Past Passive">were left</span> plugged in all day, while paper and water <span class="g-mark g-passive" data-rule="Simple Past Passive">were used</span> carelessly. Today in our community, cardboard, glass, aluminum, and clean plastic <span class="g-mark g-passive" data-rule="Simple Present Passive">are sorted</span> and <span class="g-mark g-passive" data-rule="Simple Present Passive">are recycled</span> more often. At home and at school, lights <span class="g-mark g-passive" data-rule="Simple Present Passive">are switched off</span> when rooms are empty, appliances <span class="g-mark g-passive" data-rule="Simple Present Passive (Negative)">are not kept</span> on <span class="g-mark g-vocab" data-rule="Energy Use Vocabulary">stand by</span> without reason, and daily energy <span class="g-mark g-passive" data-rule="Simple Present Passive">is reduced</span> through simple routines.
+                  In the past, electricity <span class="g-item g-passive" data-note="Simple Past Passive">was wasted</span> when devices <span class="g-item g-passive" data-note="Simple Past Passive">were left</span> plugged in all night, and paper and water <span class="g-item g-passive" data-note="Simple Past Passive">were used</span> without much care. Nowadays in our community, cardboard, glass, aluminum, and clean plastic <span class="g-item g-passive" data-note="Simple Present Passive">are sorted</span> and <span class="g-item g-passive" data-note="Simple Present Passive">are recycled</span> regularly. At home and at school, lights <span class="g-item g-passive" data-note="Simple Present Passive">are switched off</span> on exit, appliances <span class="g-item g-passive" data-note="Simple Present Passive (neg.)">are not kept</span> on <span class="g-item g-vocab" data-note="Energy vocabulary: stand by">stand by</span> needlessly, and energy <span class="g-item g-passive" data-note="Simple Present Passive">is reduced</span> every day.
                 </p>
               </section>
             </div>
 
-            <!-- Right Column: Section 3 & Section 4 -->
             <div class="space-y-5 md:border-l md:border-hairline md:pl-6">
-              <!-- SECTION 3 -->
+              <!-- Section 3: Myths, Luck & Public Opinion -->
               <section class="space-y-1.5">
-                <h3 class="font-mono text-[11px] uppercase tracking-widest text-terracotta font-medium border-b border-hairline pb-1">
-                  03 / Myths, Luck &amp; Public Opinion
-                </h3>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-terracotta border-b border-hairline pb-1">
+                  03 — Myths, Luck &amp; Public Opinion
+                </h2>
                 <p>
-                  Popular <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">beliefs</span> about saving energy still circulate every January. <span class="g-mark g-passive" data-rule="Impersonal Passive">It is believed that</span> carrying an <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">amulet</span> or spotting a lucky <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">sign</span> can fix <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">fortune</span>, and <span class="g-mark g-passive" data-rule="Impersonal Passive">it is said that</span> a <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">superstition</span> or <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">omen</span> decides whether a year brings <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">luck</span> or <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">unlucky</span> days. Yet no <span class="g-mark g-vocab" data-rule="Beliefs & Luck Vocabulary">omen</span> replaces real action. Relying heavily on <span class="g-mark g-vocab" data-rule="Energy Vocabulary">fossil fuels</span> or when people <span class="g-mark g-vocab" data-rule="Phrasal Verb">cut down</span> too many trees creates real strain, whereas <span class="g-mark g-vocab" data-rule="Renewable Energy">geothermal energy</span>, <span class="g-mark g-vocab" data-rule="Renewable Energy">hydropower</span>, and <span class="g-mark g-vocab" data-rule="Renewable Energy">biomass</span> offer steady, cleaner options.
+                  <span class="g-item g-passive" data-note="Impersonal Passive">It is believed that</span> carrying an <span class="g-item g-vocab" data-note="Belief/luck: amulet">amulet</span> or spotting a <span class="g-item g-vocab" data-note="Belief/luck: sign">sign</span> can shape <span class="g-item g-vocab" data-note="Belief/luck: fortune">fortune</span>, and <span class="g-item g-passive" data-note="Impersonal Passive">it is said that</span> a <span class="g-item g-vocab" data-note="Belief/luck: superstition">superstition</span> or <span class="g-item g-vocab" data-note="Belief/luck: omen">omen</span> brings <span class="g-item g-vocab" data-note="Belief/luck: luck">luck</span> or <span class="g-item g-vocab" data-note="Belief/luck: unlucky">unlucky</span> days. Still, no <span class="g-item g-vocab" data-note="Belief/luck: omen">omen</span> replaces practical action. Burning <span class="g-item g-vocab" data-note="Energy: fossil fuels">fossil fuels</span> or when people <span class="g-item g-vocab" data-note="Phrasal verb: cut down">cut down</span> too many trees harms the environment, while <span class="g-item g-vocab" data-note="Renewable: geothermal energy">geothermal energy</span>, <span class="g-item g-vocab" data-note="Renewable: hydropower">hydropower</span>, and <span class="g-item g-vocab" data-note="Renewable: biomass">biomass</span> offer cleaner energy choices.
                 </p>
               </section>
 
-              <!-- SECTION 4 -->
-              <section class="space-y-1.5 pt-3 border-t border-hairline">
-                <h3 class="font-mono text-[11px] uppercase tracking-widest text-terracotta font-medium border-b border-hairline pb-1">
-                  04 / Our New Year Action Plan
-                </h3>
+              <!-- Section 4: Our New Year Action Plan -->
+              <section class="space-y-1.5 pt-4 border-t border-hairline">
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-terracotta border-b border-hairline pb-1">
+                  04 — Our New Year Action Plan
+                </h2>
                 <p>
-                  This week, classmates and I <span class="g-mark g-future" data-rule="Present Continuous (Arrangement: go)">are going</span> to the campus recycling drop-off and <span class="g-mark g-future" data-rule="Present Continuous (Arrangement: come)">are coming</span> to Saturday neighborhood cleanups. Starting in January, I <span class="g-mark g-future" data-rule="Intention: be going to">am going to</span> unplug idle chargers, <span class="g-mark g-vocab" data-rule="Phrasal Verb">turn down</span> unnecessary heating or cooling, and <span class="g-mark g-vocab" data-rule="Energy Vocabulary">save energy</span> consistently. With steady habits, our streets <span class="g-mark g-future" data-rule="Prediction (Affirmative): will">will</span> look cleaner, and we <span class="g-mark g-future" data-rule="Prediction (Negative): won't">won't</span> waste valuable resources if we stay committed all year.
+                  This week, friends and I <span class="g-item g-future" data-note="Present Continuous (go)">are going</span> to the school recycling point and <span class="g-item g-future" data-note="Present Continuous (come)">are coming</span> to Saturday park cleanups. In January, I <span class="g-item g-future" data-note="Intention: be going to">am going to</span> unplug idle chargers, <span class="g-item g-vocab" data-note="Phrasal verb: turn down">turn down</span> extra heating or cooling, and <span class="g-item g-vocab" data-note="Energy: save energy">save energy</span> daily. With consistent effort, our community <span class="g-item g-future" data-note="Prediction: will">will</span> stay cleaner, and we <span class="g-item g-future" data-note="Prediction (neg.): won't">won't</span> waste resources if we stick to our plan.
                 </p>
               </section>
             </div>
-
           </div>
 
-          <!-- 2. INLINE EDITORIAL PHOTO DIPTYCH -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <!-- Photo A: Community Sorting -->
+          <!-- Secondary Photo Pair with SVG Fallbacks -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-hairline">
             <figure class="space-y-1.5">
-              <div class="editorial-frame aspect-[16/10] w-full overflow-hidden rounded border border-hairline bg-sage">
+              <div class="photo-box aspect-[16/10] overflow-hidden rounded border border-hairline bg-sage">
                 <img
-                  src="https://images.unsplash.com/photo-1532996161904-c79ec27f32bc?auto=format&amp;fit=crop&w=850&q=80"
-                  alt="Sorted glass, cardboard, and metal containers ready for community recycling"
+                  src="https://images.unsplash.com/photo-1532996161904-c79ec27f32bc?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                  alt="Sorted recyclable materials in clean bins"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                   class="w-full h-full object-cover"
                 />
                 <svg class="hidden w-full h-full" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <rect width="400" height="250" fill="#EFECE4"/>
-                  <rect x="42" y="75" width="88" height="135" rx="8" fill="#2B4236"/>
-                  <rect x="156" y="60" width="88" height="150" rx="8" fill="#B85435"/>
-                  <rect x="270" y="85" width="88" height="125" rx="8" fill="#16261E"/>
-                  <circle cx="86" cy="142" r="20" stroke="#F7F4EE" stroke-width="3" fill="none"/>
-                  <path d="M188 135 L200 115 L212 135 Z" stroke="#F7F4EE" stroke-width="3" fill="none"/>
-                  <rect x="298" y="130" width="32" height="32" rx="4" stroke="#F7F4EE" stroke-width="3" fill="none"/>
+                  <rect x="50" y="75" width="80" height="130" rx="6" fill="#3A4E43"/>
+                  <rect x="160" y="65" width="80" height="140" rx="6" fill="#A84A2E"/>
+                  <rect x="270" y="85" width="80" height="120" rx="6" fill="#16261E"/>
                 </svg>
               </div>
-              <figcaption class="font-mono text-[10px] text-forestSoft leading-snug">
-                Fig. 02 — Weekly glass, aluminum &amp; paper sorting at local drop-off stations.
+              <figcaption class="font-mono text-[10px] text-forestSoft">
+                Fig. 02 — Sorting recyclables at home and school.
               </figcaption>
             </figure>
 
-            <!-- Photo B: Clean Renewable Energy -->
             <figure class="space-y-1.5">
-              <div class="editorial-frame aspect-[16/10] w-full overflow-hidden rounded border border-hairline bg-sage">
+              <div class="photo-box aspect-[16/10] overflow-hidden rounded border border-hairline bg-sage">
                 <img
-                  src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&amp;fit=crop&w=850&q=80"
-                  alt="Clean wind turbines and green hills under morning sky"
+                  src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                  alt="Wind turbines on green hills"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                   class="w-full h-full object-cover"
                 />
                 <svg class="hidden w-full h-full" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <rect width="400" height="250" fill="#DCE5DD"/>
-                  <circle cx="310" cy="62" r="28" fill="#B85435" opacity="0.75"/>
-                  <path d="M0 190 Q130 155 260 195 T400 180 L400 250 L0 250 Z" fill="#2B4236"/>
-                  <line x1="135" y1="180" x2="135" y2="75" stroke="#16261E" stroke-width="4"/>
-                  <path d="M135 75 L105 45 M135 75 L172 62 M135 75 L128 118" stroke="#16261E" stroke-width="3.5" stroke-linecap="round"/>
-                  <line x1="255" y1="192" x2="255" y2="105" stroke="#16261E" stroke-width="3.5"/>
-                  <path d="M255 105 L230 82 M255 105 L285 95 M255 105 L250 140" stroke="#16261E" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M0 190 Q140 155 270 192 T400 175 L400 250 L0 250 Z" fill="#3A4E43"/>
+                  <line x1="150" y1="182" x2="150" y2="75" stroke="#16261E" stroke-width="3.5"/>
+                  <path d="M150 75 L122 48 M150 75 L184 62 M150 75 L144 115" stroke="#16261E" stroke-width="3" stroke-linecap="round"/>
                 </svg>
               </div>
-              <figcaption class="font-mono text-[10px] text-forestSoft leading-snug">
-                Fig. 03 — Clean renewables replace fossil fuels across forward-thinking grids.
+              <figcaption class="font-mono text-[10px] text-forestSoft">
+                Fig. 03 — Clean renewable power for the future.
               </figcaption>
             </figure>
           </div>
-
-          <!-- Editorial Pull Quote with Author Attribution -->
-          <blockquote class="py-3 px-5 bg-paperCard border-l-2 border-forest">
-            <p class="font-serif italic text-[16.5px] text-forest leading-snug">
-              “Real sustainability comes from daily habits we keep, not from waiting for good luck.”
-            </p>
-            <cite class="block mt-1.5 font-mono not-italic text-[10px] uppercase tracking-widest text-forestSoft">
-              VERDANT — Written &amp; Designed by Adjanny Atzin Chávez Lerma
-            </cite>
-          </blockquote>
         </div>
       </div>
 
-      <!-- Page 01 Folio Footer -->
+      <!-- Page 1 Footer -->
       <footer class="px-6 sm:px-10 py-3.5 bg-paperWarm/70 border-t border-hairline flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-widest text-forestSoft">
-        <span>Created by <strong class="text-forest">Adjanny Atzin Chávez Lerma</strong></span>
-        <span>Page 01 of 02</span>
+        <span>By <strong class="text-forest">Adjanny Atzin Chávez Lerma</strong></span>
+        <span>Page 01</span>
       </footer>
     </article>
 
     <!-- =================================================================== -->
-    <!-- PAGE 02: VISUAL BANNER & 12 MONTHLY ECO-RESOLUTIONS                 -->
+    <!-- PAGE 2: 12 MONTHLY ECO-RESOLUTIONS (JANUARY - DECEMBER)             -->
     <!-- =================================================================== -->
-    <article id="page-02" class="magazine-sheet rounded-md overflow-hidden flex flex-col justify-between">
+    <article id="page-two" class="magazine-page rounded-md overflow-hidden flex flex-col justify-between">
       <div>
-        <!-- Page 02 Running Header -->
+        <!-- Page 2 Header -->
         <header class="px-6 sm:px-10 pt-7 pb-4 border-b border-hairline">
-          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.18em] text-forestSoft mb-2">
-            <span>VERDANT • ANNUAL FIELD GUIDE</span>
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-forestSoft mb-2">
+            <span>VERDANT • TWELVE MONTHLY RESOLUTIONS</span>
             <span>By Adjanny Atzin Chávez Lerma</span>
           </div>
+
           <div class="flex flex-wrap items-end justify-between gap-2">
             <div>
-              <span class="font-mono text-[10.5px] uppercase tracking-widest text-terracotta font-medium block">
-                January to December
-              </span>
-              <h2 class="font-display text-2xl sm:text-[32px] font-bold text-forest leading-tight">
-                Twelve Eco-Resolutions <span class="font-serif italic font-normal text-forestSoft">for the Year</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest leading-tight">
+                Twelve Eco-Resolutions <span class="font-serif italic font-normal text-forestSoft">January to December</span>
               </h2>
+              <p class="font-mono text-[10.5px] text-forestSoft mt-1">
+                Authored by <strong class="text-forest font-medium">Adjanny Atzin Chávez Lerma</strong> — Before / Now / Benefit
+              </p>
             </div>
-            <span id="checked-counter" class="font-mono text-[11px] text-forestSoft border-b border-hairline pb-0.5">
-              0 / 12 completed
-            </span>
+
+            <div class="font-mono text-[11px] text-forest border-b border-forest pb-0.5">
+              Completed: <strong id="completed-count">0</strong> / 12
+            </div>
           </div>
         </header>
 
-        <!-- Page 02 Content Body -->
+        <!-- Page 2 Body -->
         <div class="p-6 sm:p-10 space-y-5">
-
-          <!-- 3. PAGE 2 EDITORIAL FEATURE STRIP WITH SVG FALLBACK -->
-          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center bg-paperCard p-3.5 rounded border border-hairline">
-            <div class="sm:col-span-5 editorial-frame aspect-[16/10] rounded overflow-hidden border border-hairline bg-sage">
+          <!-- Feature Strip Photo with SVG Fallback -->
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center bg-paperCard p-3 rounded border border-hairline">
+            <div class="sm:col-span-5 photo-box aspect-[16/10] overflow-hidden rounded border border-hairline bg-sage">
               <img
-                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&amp;fit=crop&w=900&q=80"
-                alt="Clean solar panels reflecting bright blue sky"
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Solar panels under a clear sky"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 class="w-full h-full object-cover"
               />
               <svg class="hidden w-full h-full" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                 <rect width="400" height="250" fill="#16261E"/>
-                <circle cx="335" cy="52" r="24" fill="#B85435"/>
-                <polygon points="45,215 115,115 330,115 280,215" fill="#2B4236" stroke="#DCE5DD" stroke-width="2"/>
-                <line x1="80" y1="165" x2="305" y2="165" stroke="#DCE5DD" stroke-width="1.5"/>
-                <line x1="170" y1="115" x2="130" y2="215" stroke="#DCE5DD" stroke-width="1.5"/>
-                <line x1="250" y1="115" x2="205" y2="215" stroke="#DCE5DD" stroke-width="1.5"/>
+                <polygon points="45,215 110,115 335,115 285,215" fill="#3A4E43" stroke="#DCE5DD" stroke-width="2"/>
+                <line x1="78" y1="165" x2="310" y2="165" stroke="#DCE5DD" stroke-width="1.5"/>
               </svg>
             </div>
             <div class="sm:col-span-7 space-y-1">
-              <span class="font-mono text-[10px] uppercase tracking-widest text-terracotta font-medium block">
-                Before — Now — Benefit
-              </span>
-              <h3 class="font-display font-semibold text-lg text-forest leading-snug">
-                Sustainable habits all year round
+              <h3 class="font-display font-semibold text-base text-forest">
+                Monthly Habits for Home, School &amp; Community
               </h3>
               <p class="text-[13px] text-forestSoft leading-relaxed">
-                Each monthly resolution contrasts how resources <span class="g-mark g-passive" data-rule="Simple Past Passive">were wasted</span> before with what <span class="g-mark g-passive" data-rule="Simple Present Passive">is practiced</span> now—and the benefit it <span class="g-mark g-future" data-rule="Future: will">will</span> bring. Authored by <strong class="text-forest font-medium">Adjanny Atzin Chávez Lerma</strong>.
+                Check off each month as you review or adopt the resolution. Every card shows what <span class="g-item g-passive" data-note="Simple Past Passive">was done</span> before, what <span class="g-item g-passive" data-note="Simple Present Passive">is done</span> now, and what <span class="g-item g-future" data-note="Future: will">will</span> improve.
               </p>
             </div>
           </div>
 
-          <!-- 12 MONTHLY RESOLUTIONS GRID WITH INTERACTIVE CHECKBOXES & CLEAN LABELS -->
-          <div id="twelve-goals-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3">
-            <!-- Populated dynamically via script -->
-          </div>
+          <!-- 12 Monthly Resolutions Grid -->
+          <div id="monthly-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
         </div>
       </div>
 
-      <!-- Page 02 Folio Footer -->
+      <!-- Page 2 Footer -->
       <footer class="px-6 sm:px-10 py-3.5 bg-paperWarm/70 border-t border-hairline flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-widest text-forestSoft">
         <span>© <strong class="text-forest">Adjanny Atzin Chávez Lerma</strong> • New Year, Greener You</span>
-        <span>Page 02 of 02</span>
+        <span>Page 02</span>
       </footer>
     </article>
 
   </main>
 
-  <!-- ===================================================================== -->
-  <!-- INTERACTIVE MAGAZINE LOGIC                                            -->
-  <!-- ===================================================================== -->
   <script>
-    // Subtle inline SVG icons for each month
-    const monthIcons = [
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6m-5 0v3l-2 3v11a1 1 0 001 1h6a1 1 0 001-1V9l-2-3V3"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 6a1 1 0 100-2 1 1 0 000 2zm-3 11.5V14l-3-3 4-3 2 3h3"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9zm0 0c0-4.97-4.03-9-9-9 0 4.97 4.03 9 9 9zm0 0V7"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/></svg>',
-      '<svg class="w-4 h-4 text-forestSoft" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8m16 0H4m16 0l-2-4H6l-2 4m8-4v14m0-14c-1.5-2.5-4-2.5-4 0s4 0 4 0zm0 0c1.5-2.5 4-2.5 4 0s-4 0-4 0z"/></svg>'
-    ];
-
-    const twelveGoals = [
+    const monthlyResolutions = [
       {
-        num: "01",
         month: "January",
-        goal: "Produce less household waste",
-        before: "Disposable bags and single-use containers were used automatically on shopping trips.",
-        now: "Reusable tote bags are carried and recyclable waste is sorted into clean bins.",
-        benefit: "Less trash will pile up at home and neighborhoods will stay cleaner."
+        title: "Cut down on household trash",
+        before: "Disposable bags and single-use containers were used on almost every shopping trip.",
+        now: "Reusable tote bags are carried and recyclable items are sorted into clean bins.",
+        benefit: "Less trash will pile up at home and local streets will stay cleaner."
       },
       {
-        num: "02",
         month: "February",
-        goal: "Switch off lights & unplug chargers",
-        before: "Room lights and phone chargers were left on even when nobody was around.",
-        now: "Lights are switched off on the way out and idle chargers are unplugged.",
-        benefit: "Less electricity will be wasted and monthly utility bills will drop."
+        title: "Switch off lights and unplug chargers",
+        before: "Room lights and phone chargers were left on even in empty rooms.",
+        now: "Lights are switched off when leaving and idle chargers are unplugged.",
+        benefit: "Electricity will be saved and monthly utility bills will go down."
       },
       {
-        num: "03",
         month: "March",
-        goal: "Save water at home and school",
+        title: "Conserve water at home and school",
         before: "Tap water was left running while brushing teeth or rinsing dishes.",
-        now: "Taps are turned off while lathering up and leaks are reported right away.",
-        benefit: "Fresh water will be conserved for everyday needs."
+        now: "Taps are turned off while lathering up and leaks are reported quickly.",
+        benefit: "Clean water will be preserved for everyday routines."
       },
       {
-        num: "04",
         month: "April",
-        goal: "Cut down on single-use plastic",
+        title: "Replace single-use plastic bottles",
         before: "Bottled water and plastic cups were bought almost every day.",
         now: "A refillable bottle is brought to class and errands instead of buying plastic.",
-        benefit: "Fewer plastic bottles will end up in streets, parks, and waterways."
+        benefit: "Fewer plastic bottles will end up in parks and waterways."
       },
       {
-        num: "05",
         month: "May",
-        goal: "Walk, bike, or share rides",
+        title: "Walk, bike, or share rides",
         before: "Short trips were driven by car even when walking was easy.",
-        now: "Walking, cycling, or carpooling is chosen for nearby errands and classes.",
-        benefit: "Fewer emissions will be released and daily exercise will improve."
+        now: "Walking, cycling, or carpooling is chosen for nearby errands and school.",
+        benefit: "Fewer emissions will be released and daily stamina will improve."
       },
       {
-        num: "06",
         month: "June",
-        goal: "Use paper thoughtfully",
-        before: "Extra sheets were printed hastily and half-used notebooks were tossed.",
-        now: "Both sides of paper are used and digital notes are taken whenever possible.",
-        benefit: "Paper consumption will drop and more trees will be protected."
+        title: "Use paper with care",
+        before: "Extra pages were printed hastily and half-used notebooks were tossed.",
+        now: "Both sides of paper are used and digital notes are taken when helpful.",
+        benefit: "Paper waste will drop and more trees will be protected."
       },
       {
-        num: "07",
         month: "July",
-        goal: "Prevent food waste",
-        before: "Too much food was cooked or bought and leftovers were thrown out.",
-        now: "Meals are planned ahead and leftovers are stored for lunch the next day.",
-        benefit: "You will save money and avoid wasting the energy used to grow food."
+        title: "Prevent food waste",
+        before: "Too much food was cooked or bought and leftovers were thrown away.",
+        now: "Meals are planned ahead and leftovers are saved for lunch the next day.",
+        benefit: "You will save money and avoid wasting food resources."
       },
       {
-        num: "08",
         month: "August",
-        goal: "Organize classroom recycling",
-        before: "Classroom trash was mixed together in a single bin.",
-        now: "Clear bins for paper, cardboard, cans, and plastics are set up and used.",
+        title: "Sort classroom recyclables",
+        before: "Classroom paper, cans, and wrappers were mixed into one trash bin.",
+        now: "Separate bins for paper, cardboard, cans, and plastic are used in class.",
         benefit: "More materials will be recycled and classmates will build greener habits."
       },
       {
-        num: "09",
         month: "September",
-        goal: "Repair & reuse before buying new",
-        before: "Worn bags, clothes, or tools were replaced at the first small tear.",
-        now: "Items are mended, repaired, or donated whenever they still work.",
-        benefit: "Impulse buying will decrease and everyday items will last much longer."
+        title: "Repair and reuse before buying new",
+        before: "Backpacks, clothes, or tools were replaced at the first small tear.",
+        now: "Items are repaired, mended, or donated whenever they still work.",
+        benefit: "Impulse spending will drop and everyday items will last longer."
       },
       {
-        num: "10",
         month: "October",
-        goal: "Learn about renewable energy",
-        before: "Clean power options like solar, geothermal, and hydropower were rarely discussed.",
-        now: "Accurate information about renewable energy is shared and explored.",
-        benefit: "More people will understand clean alternatives to fossil fuels."
+        title: "Explore renewable energy",
+        before: "Renewable options like solar, geothermal, and hydropower were rarely discussed.",
+        now: "Clear facts about clean energy and renewables are shared and discussed.",
+        benefit: "More people will understand cleaner alternatives to fossil fuels."
       },
       {
-        num: "11",
         month: "November",
-        goal: "Care for local green spaces",
-        before: "Potted plants and local planters were watered only on occasion.",
-        now: "Native plants are watered regularly and nearby green spots are kept tidy.",
+        title: "Tend plants and local green spots",
+        before: "Potted plants and neighborhood planters were watered only now and then.",
+        now: "Plants are watered on schedule and nearby green areas are kept tidy.",
         benefit: "Shaded, welcoming green spaces will stay healthy for everyone."
       },
       {
-        num: "12",
         month: "December",
-        goal: "Celebrate with low-waste wrapping",
+        title: "Choose low-waste holiday wrapping",
         before: "Shiny foil paper and single-use decorations were bought in large amounts.",
-        now: "Recycled paper, cloth bags, or homemade gifts are chosen for celebrations.",
-        benefit: "Holiday waste won't pile up after the season ends."
+        now: "Recycled paper, fabric bags, or homemade gifts are used for celebrations.",
+        benefit: "Holiday trash won't pile up after the celebrations end."
       }
     ];
 
-    const adoptedSet = new Set();
+    const completedSet = new Set();
 
-    function renderMonthlyGoals() {
-      const container = document.getElementById('twelve-goals-grid');
-      container.innerHTML = twelveGoals.map((item, idx) => `
-        <div
-          id="goal-card-${idx}"
-          class="goal-card p-3 rounded border border-hairline bg-paperCard hover:border-forestSoft transition-colors flex flex-col justify-between"
-        >
-          <div>
-            <!-- Card Header with Subtle Icon, Title & Interactive Checkbox -->
-            <div class="flex items-start justify-between gap-2 pb-1.5 mb-2 border-b border-hairline">
-              <div class="flex items-start gap-2">
-                <span class="w-6 h-6 mt-0.5 flex items-center justify-center shrink-0">
-                  ${monthIcons[idx]}
-                </span>
-                <div>
-                  <span class="font-mono text-[9.5px] tracking-widest uppercase text-terracotta block leading-none">
-                    ${item.num} • ${item.month}
-                  </span>
-                  <h3 class="goal-title-text font-display font-semibold text-[14.5px] text-forest leading-tight mt-0.5">
-                    ${item.goal}
-                  </h3>
-                </div>
-              </div>
-              <label class="inline-flex items-center cursor-pointer pt-0.5 shrink-0" title="Mark ${item.month} goal as completed">
-                <input
-                  type="checkbox"
-                  id="goal-checkbox-${idx}"
-                  onchange="toggleGoal(${idx})"
-                  class="w-4 h-4 accent-[#16261E] rounded cursor-pointer"
-                />
-              </label>
+    function renderResolutions() {
+      const grid = document.getElementById('monthly-grid');
+      grid.innerHTML = monthlyResolutions.map((item, index) => `
+        <div id="month-card-${index}" class="month-entry bg-paperCard border border-hairline rounded p-3 transition-colors">
+          <div class="flex items-start justify-between gap-2 pb-1.5 mb-2 border-b border-hairline">
+            <div>
+              <span class="font-mono text-[10px] uppercase tracking-widest text-terracotta block">
+                ${item.month}
+              </span>
+              <h3 class="font-display font-semibold text-[14.5px] text-forest leading-snug">
+                ${item.title}
+              </h3>
             </div>
+            <label class="inline-flex items-center cursor-pointer pt-0.5 shrink-0" title="Mark ${item.month} resolution as completed">
+              <input
+                type="checkbox"
+                id="month-check-${index}"
+                onchange="toggleMonth(${index})"
+                class="w-4 h-4 accent-[#16261E] cursor-pointer"
+              />
+            </label>
+          </div>
 
-            <!-- Clean Typographic Before / Now / Benefit Lines (No Heavy Bars) -->
-            <dl class="space-y-1.5 text-[12px] leading-[1.45] text-forest/90">
-              <div>
-                <dt class="inline font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Before:</dt>
-                <dd class="inline"><span class="g-mark g-passive" data-rule="Simple Past Passive">${item.before}</span></dd>
-              </div>
-              <div>
-                <dt class="inline font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Now:</dt>
-                <dd class="inline"><span class="g-mark g-passive" data-rule="Simple Present Passive">${item.now}</span></dd>
-              </div>
-              <div>
-                <dt class="inline font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Benefit:</dt>
-                <dd class="inline"><span class="g-mark g-future" data-rule="Future Impact (will / won't)">${item.benefit}</span></dd>
-              </div>
-            </dl>
+          <!-- Clean Typographic Lines with Subtle Hairline Labels (No Colored Bars/Pills) -->
+          <div class="space-y-1.5 text-[12px] leading-[1.45] text-forest">
+            <p class="border-b border-hairline/60 pb-1">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Before:</span>
+              <span class="g-item g-passive" data-note="Simple Past Passive">${item.before}</span>
+            </p>
+            <p class="border-b border-hairline/60 pb-1">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Now:</span>
+              <span class="g-item g-passive" data-note="Simple Present Passive">${item.now}</span>
+            </p>
+            <p>
+              <span class="font-mono text-[10px] uppercase tracking-wider text-forestSoft mr-1.5">Benefit:</span>
+              <span class="g-item g-future" data-note="Future: will / won't">${item.benefit}</span>
+            </p>
           </div>
         </div>
       `).join('');
     }
 
-    function toggleGoal(index) {
-      const checkbox = document.getElementById(`goal-checkbox-${index}`);
-      const card = document.getElementById(`goal-card-${index}`);
+    function toggleMonth(index) {
+      const checkbox = document.getElementById(`month-check-${index}`);
+      const card = document.getElementById(`month-card-${index}`);
 
       if (checkbox.checked) {
-        adoptedSet.add(index);
-        card.classList.add('is-checked');
+        completedSet.add(index);
+        card.classList.add('is-done');
       } else {
-        adoptedSet.delete(index);
-        card.classList.remove('is-checked');
+        completedSet.delete(index);
+        card.classList.remove('is-done');
       }
 
-      document.getElementById('checked-counter').textContent = `${adoptedSet.size} / 12 completed`;
+      document.getElementById('completed-count').textContent = completedSet.size;
     }
 
-    function setViewMode(mode) {
-      const wrapper = document.getElementById('spread-wrapper');
-      const p1 = document.getElementById('page-01');
-      const p2 = document.getElementById('page-02');
-
-      const btns = {
-        spread: document.getElementById('btn-view-spread'),
-        p1: document.getElementById('btn-view-p1'),
-        p2: document.getElementById('btn-view-p2')
-      };
-
-      Object.keys(btns).forEach(key => {
-        if (key === mode) {
-          btns[key].classList.add('bg-forest', 'text-paper', 'font-medium');
-          btns[key].classList.remove('text-forestSoft');
-        } else {
-          btns[key].classList.remove('bg-forest', 'text-paper', 'font-medium');
-          btns[key].classList.add('text-forestSoft');
-        }
-      });
+    function switchLayout(mode) {
+      const spread = document.getElementById('magazine-spread');
+      const pageOne = document.getElementById('page-one');
+      const pageTwo = document.getElementById('page-two');
+      const btnSpread = document.getElementById('btn-spread');
+      const btnSingle = document.getElementById('btn-single');
 
       if (mode === 'spread') {
-        wrapper.classList.remove('max-w-3xl', 'grid-cols-1');
-        wrapper.classList.add('max-w-[1420px]', 'xl:grid-cols-2');
-        p1.classList.remove('hidden');
-        p2.classList.remove('hidden');
-      } else if (mode === 'p1') {
-        wrapper.classList.remove('max-w-[1420px]', 'xl:grid-cols-2');
-        wrapper.classList.add('max-w-3xl', 'grid-cols-1');
-        p1.classList.remove('hidden');
-        p2.classList.add('hidden');
-      } else if (mode === 'p2') {
-        wrapper.classList.remove('max-w-[1420px]', 'xl:grid-cols-2');
-        wrapper.classList.add('max-w-3xl', 'grid-cols-1');
-        p1.classList.add('hidden');
-        p2.classList.remove('hidden');
-      }
-    }
-
-    let grammarActive = false;
-    function toggleGrammarSpotlight() {
-      grammarActive = !grammarActive;
-      document.body.classList.toggle('grammar-on', grammarActive);
-
-      const dot = document.getElementById('grammar-dot');
-      const btn = document.getElementById('btn-grammar');
-      const label = document.getElementById('grammar-label');
-      const legend = document.getElementById('grammar-legend');
-
-      if (grammarActive) {
-        dot.classList.remove('bg-forestSoft/40');
-        dot.classList.add('bg-terracotta');
-        btn.classList.add('border-forest', 'bg-paperWarm');
-        label.textContent = 'Grammar Spotlight: On';
-        legend.classList.remove('hidden');
+        spread.classList.remove('max-w-3xl', 'grid-cols-1');
+        spread.classList.add('max-w-[1420px]', 'xl:grid-cols-2');
+        pageOne.classList.remove('hidden');
+        pageTwo.classList.remove('hidden');
+        btnSpread.className = 'px-2.5 py-1 rounded bg-forest text-paper transition cursor-pointer';
+        btnSingle.className = 'px-2.5 py-1 rounded text-forestSoft hover:text-forest transition cursor-pointer';
       } else {
-        dot.classList.add('bg-forestSoft/40');
-        dot.classList.remove('bg-terracotta');
-        btn.classList.remove('border-forest', 'bg-paperWarm');
-        label.textContent = 'Grammar Spotlight: Off';
-        legend.classList.add('hidden');
+        spread.classList.remove('max-w-[1420px]', 'xl:grid-cols-2');
+        spread.classList.add('max-w-3xl', 'grid-cols-1');
+        pageOne.classList.remove('hidden');
+        pageTwo.classList.remove('hidden');
+        btnSingle.className = 'px-2.5 py-1 rounded bg-forest text-paper transition cursor-pointer';
+        btnSpread.className = 'px-2.5 py-1 rounded text-forestSoft hover:text-forest transition cursor-pointer';
       }
     }
 
-    window.addEventListener('DOMContentLoaded', () => {
-      renderMonthlyGoals();
-    });
+    let grammarOn = false;
+    function toggleGrammar() {
+      grammarOn = !grammarOn;
+      document.body.classList.toggle('grammar-active', grammarOn);
+
+      const btn = document.getElementById('btn-grammar');
+      const key = document.getElementById('grammar-key');
+
+      if (grammarOn) {
+        btn.textContent = 'Grammar: On';
+        btn.classList.add('border-forest', 'bg-paperWarm');
+        key.classList.remove('hidden');
+      } else {
+        btn.textContent = 'Grammar: Off';
+        btn.classList.remove('border-forest', 'bg-paperWarm');
+        key.classList.add('hidden');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', renderResolutions);
   </script>
 </body>
 </html>
